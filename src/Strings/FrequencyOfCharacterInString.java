@@ -12,7 +12,7 @@ public class FrequencyOfCharacterInString {
 		Map<Character, Integer> map = new HashMap<>();
 
 		for (char ch : input.toCharArray()) {
-			map.put(ch, map.getOrDefault(ch, 0) + 1);
+			map.put(ch, map.getOrDefault(ch, 0) + 1);    //checks if the character present or not and counts
 		}
 
 		System.out.println("Character Frequencies:");
